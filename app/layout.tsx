@@ -1,36 +1,36 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
+const description =
+  'JeuxScopes.com is a memorable premium .com domain for gaming platforms, online games, game discovery, and interactive entertainment. Inquire about acquisition.'
+
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+  metadataBase: new URL('https://jeuxscopes.com'),
+  title: 'JeuxScopes.com – Premium Gaming Domain Name for Sale',
+  description,
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    url: 'https://jeuxscopes.com/',
+    siteName: 'JeuxScopes.com',
+    title: 'JeuxScopes.com – Premium Gaming Domain Name for Sale',
+    description,
+    images: [{ url: '/jeuxscopes-hero.png', width: 1536, height: 1024, alt: 'A luminous portal suggesting a world of games' }],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'JeuxScopes.com – Premium Gaming Domain Name for Sale',
+    description,
+    images: [{ url: '/jeuxscopes-hero.png', alt: 'A luminous portal suggesting a world of games' }],
+  },
+  robots: { index: true, follow: true },
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'dark',
+  themeColor: '#080b16',
+  width: 'device-width',
+  initialScale: 1,
 }
 
 export default function RootLayout({
@@ -39,11 +39,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
-      <body className="antialiased">
-        {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
-      </body>
+    <html lang="en" className="bg-background">
+      <body className="antialiased">{children}</body>
     </html>
   )
 }
