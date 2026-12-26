@@ -177,7 +177,7 @@ export default function AboutPage() {
               How to contact the owner
             </h2>
             <p>
-              <RichText text="Acquisition inquiries are handled by email at [abdelali.domains@gmail.com](mailto:abdelali.domains@gmail.com). There are no accounts, forms, or payment pages on this site." />{' '}
+              <RichText text="Acquisition inquiries are handled by email at [contact@jeuxscopes.com](mailto:contact@jeuxscopes.com). There are no accounts, forms, or payment pages on this site." />{' '}
               A good first message includes your intended use for the domain, your timeline, and any questions
               about terms.
             </p>
