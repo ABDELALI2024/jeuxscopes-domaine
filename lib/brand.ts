@@ -9,7 +9,7 @@ export const brand = {
   domain: 'jeuxscopes.com',
   url: 'https://jeuxscopes.com',
   tagline: 'Explore the World of Games.',
-  contactEmail: 'abdelali.domains@gmail.com',
+  contactEmail: 'contact@jeuxscopes.com',
   inquirySubject: 'JeuxScopes.com Acquisition Inquiry',
   inquirySubjectFr: "Demande d'acquisition de JeuxScopes.com",
   category: 'Premium domain name',

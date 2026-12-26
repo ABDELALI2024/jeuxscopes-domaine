@@ -199,7 +199,7 @@ export const guides: Guide[] = [
       },
       {
         type: 'p',
-        text: 'This is a description of the name’s fit, not an objective ranking. JeuxScopes.com is offered for acquisition by its owner as a domain name only; you can read more [about JeuxScopes.com](/about), explore [potential applications](/use-cases), or [contact the owner](mailto:abdelali.domains@gmail.com) to discuss terms.',
+        text: 'This is a description of the name’s fit, not an objective ranking. JeuxScopes.com is offered for acquisition by its owner as a domain name only; you can read more [about JeuxScopes.com](/about), explore [potential applications](/use-cases), or [contact the owner](mailto:contact@jeuxscopes.com) to discuss terms.',
       },
     ],
     faqs: [
@@ -338,7 +338,7 @@ export const guides: Guide[] = [
       },
       {
         type: 'p',
-        text: 'The offer concerns the domain name only unless additional assets are explicitly agreed in writing. No price is published on this site; price and terms are discussed with the owner. You can [read the FAQ](/faq) for acquisition questions or [contact the owner](mailto:abdelali.domains@gmail.com) to begin a conversation.',
+        text: 'The offer concerns the domain name only unless additional assets are explicitly agreed in writing. No price is published on this site; price and terms are discussed with the owner. You can [read the FAQ](/faq) for acquisition questions or [contact the owner](mailto:contact@jeuxscopes.com) to begin a conversation.',
       },
     ],
     faqs: [
@@ -472,7 +472,7 @@ export const guides: Guide[] = [
       },
       {
         type: 'p',
-        text: 'Paired with the .com extension, the name travels across France, Belgium, Switzerland, Canada, and French-speaking Africa without being tied to one country. It is offered for acquisition by its owner as a domain name only — you can [read more about JeuxScopes.com](/about) or [contact the owner](mailto:abdelali.domains@gmail.com) for terms.',
+        text: 'Paired with the .com extension, the name travels across France, Belgium, Switzerland, Canada, and French-speaking Africa without being tied to one country. It is offered for acquisition by its owner as a domain name only — you can [read more about JeuxScopes.com](/about) or [contact the owner](mailto:contact@jeuxscopes.com) for terms.',
       },
     ],
     faqs: [

@@ -51,7 +51,7 @@ export const faqGroups: FaqGroup[] = [
       {
         id: 'owner',
         question: 'Who is offering the domain?',
-        answer: 'The domain is offered directly by its owner. Inquiries are handled by email at abdelali.domains@gmail.com.',
+        answer: 'The domain is offered directly by its owner. Inquiries are handled by email at contact@jeuxscopes.com.',
       },
       {
         id: 'included',
@@ -69,7 +69,7 @@ export const faqGroups: FaqGroup[] = [
         id: 'how-to-acquire',
         question: 'How do I start an acquisition inquiry?',
         answer:
-          'Email abdelali.domains@gmail.com with the subject “JeuxScopes.com Acquisition Inquiry.” Sharing your intended use, timeline, and any questions about terms helps the conversation start efficiently.',
+          'Email contact@jeuxscopes.com with the subject “JeuxScopes.com Acquisition Inquiry.” Sharing your intended use, timeline, and any questions about terms helps the conversation start efficiently.',
       },
       {
         id: 'transfer',
@@ -152,6 +152,6 @@ export const frFaqs: FaqItem[] = [
     id: 'comment',
     question: 'Comment acquérir JeuxScopes.com ?',
     answer:
-      'Écrivez au propriétaire à abdelali.domains@gmail.com avec l’objet « Demande d’acquisition de JeuxScopes.com ». Le prix et les modalités sont discutés directement avec le propriétaire.',
+      'Écrivez au propriétaire à contact@jeuxscopes.com avec l’objet « Demande d’acquisition de JeuxScopes.com ». Le prix et les modalités sont discutés directement avec le propriétaire.',
   },
 ]
