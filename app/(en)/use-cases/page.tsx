@@ -105,7 +105,7 @@ export default function UseCasesPage() {
               and how well it serves players.
             </p>
             <p>
-              <RichText text="For a practical view of how names are evaluated, read [How to choose a gaming domain name](/guides/choosing-a-gaming-domain-name) and [Premium domain vs. new registration](/guides/premium-domain-vs-new-registration). You can also [contact the owner](mailto:abdelali.domains@gmail.com) to discuss intended use and terms." />
+              <RichText text="For a practical view of how names are evaluated, read [How to choose a gaming domain name](/guides/choosing-a-gaming-domain-name) and [Premium domain vs. new registration](/guides/premium-domain-vs-new-registration). You can also [contact the owner](mailto:contact@jeuxscopes.com) to discuss intended use and terms." />
             </p>
           </div>
         </section>

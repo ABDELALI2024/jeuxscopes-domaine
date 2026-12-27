@@ -4,7 +4,7 @@
 
 const BASE = (process.env.BASE_URL || 'http://localhost:3100').replace(/\/$/, '')
 const ORIGIN = 'https://jeuxscopes.com'
-const EMAIL = 'abdelali.domains@gmail.com'
+const EMAIL = 'contact@jeuxscopes.com'
 
 const pages = [
   { path: '/', lang: 'en', titleIncludes: 'JeuxScopes.com', types: ['WebSite', 'WebPage', 'Product', 'Brand', 'FAQPage', 'Organization'] },
