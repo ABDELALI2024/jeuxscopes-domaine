@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/json-ld'
 import { PageHero } from '@/components/page-hero'
 import { PageShell } from '@/components/page-shell'
 import { RichText } from '@/components/rich-text'
-import { brand, brandFacts, routes } from '@/lib/brand'
+import { brand, brandFacts, inquiryHref, routes } from '@/lib/brand'
 import { aboutGraph, type PageSeo } from '@/lib/schema'
 import { pageMetadata } from '@/lib/seo'
 import { notIncludedUnlessAgreed } from '@/lib/use-cases'
@@ -177,7 +177,7 @@ export default function AboutPage() {
               How to contact the owner
             </h2>
             <p>
-              <RichText text="Acquisition inquiries are handled by email at [contact@jeuxscopes.com](mailto:contact@jeuxscopes.com). There are no accounts, forms, or payment pages on this site." />{' '}
+              <RichText text={`Acquisition inquiries are handled by email at [contact@jeuxscopes.com](${inquiryHref}). There are no accounts, forms, or payment pages on this site.`} />{' '}
               A good first message includes your intended use for the domain, your timeline, and any questions
               about terms.
             </p>

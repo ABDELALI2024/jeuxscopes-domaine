@@ -22,6 +22,7 @@ export type LandingCopy = {
   primaryCta: string
   secondaryCta: string
   heroNote: string
+  escrowNote: string
   heroImageAlt: string
   heroCaption: string
   heroBottomLeft: string
@@ -110,6 +111,7 @@ const en: LandingCopy = {
   primaryCta: 'Acquire This Domain',
   secondaryCta: 'Discuss Acquisition',
   heroNote: 'Domain name only. No operating business or other assets are represented.',
+  escrowNote: 'Secure domain transfer available via Escrow.com (buyer protection & safe handover).',
   heroImageAlt: 'A luminous glass portal opening onto a field of distant lights',
   heroCaption: 'DISCOVER WHAT’S NEXT',
   heroBottomLeft: 'AN ADDRESS WITH ROOM TO PLAY',
@@ -291,6 +293,7 @@ const fr: LandingCopy = {
   primaryCta: 'Acquérir ce domaine',
   secondaryCta: 'Discuter de l’acquisition',
   heroNote: 'Nom de domaine uniquement. Aucune entreprise en activité ni aucun autre actif n’est représenté.',
+  escrowNote: 'Transfert de domaine sécurisé disponible via Escrow.com (protection de l’acheteur et remise sécurisée).',
   heroImageAlt: 'Un portail de verre lumineux ouvert sur un champ de lumières lointaines',
   heroCaption: 'DÉCOUVRIR LA SUITE',
   heroBottomLeft: 'UNE ADRESSE QUI LAISSE PLACE AU JEU',

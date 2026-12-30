@@ -10,8 +10,7 @@ export const brand = {
   url: 'https://jeuxscopes.com',
   tagline: 'Explore the World of Games.',
   contactEmail: 'contact@jeuxscopes.com',
-  inquirySubject: 'JeuxScopes.com Acquisition Inquiry',
-  inquirySubjectFr: "Demande d'acquisition de JeuxScopes.com",
+  inquirySubject: 'Inquiry regarding JeuxScopes.com',
   category: 'Premium domain name',
   industry: 'Domain names — gaming and interactive entertainment',
   languages: ['en', 'fr'] as const,
@@ -40,8 +39,16 @@ export const routes = {
   monitoring: '/monitoring',
 } as const
 
-export const inquiryHref = `mailto:${brand.contactEmail}?subject=${encodeURIComponent(brand.inquirySubject)}`
-export const inquiryHrefFr = `mailto:${brand.contactEmail}?subject=${encodeURIComponent(brand.inquirySubjectFr)}`
+const inquiryBody = [
+  'Hello Abdelali,',
+  '',
+  `I am interested in acquiring ${brand.name}. Please share your pricing details and the Escrow transfer process.`,
+  '',
+  'Best regards,',
+].join('\r\n')
+
+export const inquiryHref = `mailto:${brand.contactEmail}?subject=${encodeURIComponent(brand.inquirySubject)}&body=${encodeURIComponent(inquiryBody)}`
+export const inquiryHrefFr = inquiryHref
 
 export function absoluteUrl(path: string): string {
   if (!path || path === '/') return brand.url

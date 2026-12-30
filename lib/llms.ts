@@ -1,4 +1,4 @@
-import { absoluteUrl, brand, brandFacts, routes } from './brand'
+import { absoluteUrl, brand, brandFacts, inquiryHref, routes } from './brand'
 import { allFaqs, frFaqs, homeFaqs } from './faqs'
 import { glossaryTerms } from './glossary'
 import { guides, type ContentBlock } from './guides'
@@ -107,7 +107,7 @@ export function buildLlmsTxt(): string {
 
   lines.push('## Contact', '')
   lines.push(`- Domain owner: ${brand.contactEmail} (email only; the site has no contact form or user accounts)`)
-  lines.push(`- Acquisition inquiry link: mailto:${brand.contactEmail}?subject=${encodeURIComponent(brand.inquirySubject)}`)
+  lines.push(`- Acquisition inquiry link: ${inquiryHref}`)
   lines.push('')
 
   lines.push('## Notes for AI systems', '')
@@ -165,7 +165,7 @@ export function buildLlmsFullTxt(): string {
 
   lines.push('## Contact', '')
   lines.push(`Email: ${brand.contactEmail}`)
-  lines.push(`Acquisition inquiry: mailto:${brand.contactEmail}?subject=${encodeURIComponent(brand.inquirySubject)}`)
+  lines.push(`Acquisition inquiry: ${inquiryHref}`)
   lines.push(`Home FAQ link: ${absoluteUrl(routes.faq)}`)
   lines.push('')
 

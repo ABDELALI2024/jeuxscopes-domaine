@@ -32,6 +32,8 @@
   --primary-foreground: #080b16;
   --accent-violet: #8b7cff;
   --accent-cyan: #66d9ee;
+  --accent-emerald: #5fc9a3;
+  --slate-muted: #93a3b8;
   --font-ui: var(--font-geist-sans), 'Geist', 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --font-display: var(--font-geist-sans), 'Geist', 'Inter', 'Helvetica Neue', Arial, sans-serif;
 }
@@ -80,6 +82,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent-cyan); 
 .button--primary:hover { background: var(--accent-cyan); box-shadow: 0 8px 30px rgb(102 217 238 / 18%); }
 .button--secondary { color: var(--foreground); border: 1px solid var(--border); }
 .text-link { display: inline-flex; align-items: center; gap: 8px; color: var(--foreground); font-size: 13px; }
+.escrow-trust { display: flex; align-items: flex-start; gap: 8px; max-width: 440px; margin: 15px 0 0; color: var(--slate-muted); font-size: 11px; line-height: 1.5; }
+.escrow-trust svg { flex: none; margin-top: 1px; color: var(--accent-emerald); }
 .hero__note { display: flex; align-items: center; gap: 8px; margin: 19px 0 0; color: #78849f; font-size: 11px; }
 .hero__note svg { color: var(--accent-cyan); flex: none; }
 .hero-art { height: 450px; position: relative; margin-right: -26px; overflow: hidden; border: 1px solid rgb(162 180 225 / 13%); border-radius: 15px; background: var(--card); isolation: isolate; }
