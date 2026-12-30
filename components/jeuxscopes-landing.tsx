@@ -10,6 +10,7 @@ import {
   Globe2,
   Layers3,
   Mail,
+  ShieldCheck,
   Sparkles,
 } from 'lucide-react'
 import type { BrandLocale } from '@/lib/brand'
@@ -96,6 +97,10 @@ export function JeuxScopesLanding({ locale }: { locale: BrandLocale }) {
                 {copy.secondaryCta} <ArrowUpRight size={15} aria-hidden="true" />
               </a>
             </div>
+            <p className="escrow-trust">
+              <ShieldCheck size={14} aria-hidden="true" />
+              <span>{copy.escrowNote}</span>
+            </p>
             <p className="hero__note">
               <Check size={14} aria-hidden="true" /> {copy.heroNote}
             </p>
